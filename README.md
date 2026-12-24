@@ -5,6 +5,9 @@
 
 Airplayn is a media center for your Mac. Browse movies and shows, keep track of what you're watching, and play it all on your Mac or on your TV through an Apple TV, with 4K, HDR, surround sound and subtitles.
 
+<p align="center"><img src="images/home.png" alt="Airplayn's home screen, with a featured show, Continue Watching and Top Picks for You" width="100%"></p>
+<p align="center"><sub>Shown with sample titles and artwork.</sub></p>
+
 | | |
 |---|---|
 | **Browse** | Movies, shows and what's in theaters, by category, decade or rating |
